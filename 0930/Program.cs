@@ -10,6 +10,14 @@ namespace _0930
     {
         static void Main(string[] args)
         {
+            Console.Write("Hello");
+            Console.Write("World");
+            Console.WriteLine(",ID");
+
+            Console.Write("Press Q to exit");
+            string ret = Console.ReadLine();
+            Console.WriteLine("-----------");
+            Console.WriteLine("Ret:" + ret);
         }
     }
 }
